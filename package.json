@@ -1,0 +1,33 @@
+{
+  "name": "daymark-extension",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build:logo": "python3 scripts/build-logo.py",
+    "build": "tsc -b && vite build && node scripts/build-content.mjs",
+    "package:store": "python3 scripts/package-store.py",
+    "typecheck": "tsc -b --pretty false",
+    "test": "vitest run",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@fontsource/ibm-plex-mono": "^5.2.6",
+    "@fontsource/rajdhani": "^5.2.6",
+    "@phosphor-icons/react": "^2.1.10",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.1.2",
+    "@types/node": "^24.5.2",
+    "@types/react": "^19.1.10",
+    "@types/react-dom": "^19.1.7",
+    "@vitejs/plugin-react": "^5.0.4",
+    "esbuild": "^0.28.1",
+    "typescript": "^6.0.2",
+    "vite": "^7.1.7",
+    "vitest": "^3.2.4"
+  }
+}

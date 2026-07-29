@@ -1,0 +1,10 @@
+node_modules/
+dist/
+*.tsbuildinfo
+.DS_Store
+.vite/
+release/
+website/implementation-*.png
+website/design-qa-*-comparison*.png
+website/source-option-1.png
+website/src/App 2.jsx

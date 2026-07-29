@@ -1,0 +1,57 @@
+.icon-button,
+.popup__footer button,
+.button,
+.commitment__check {
+  transition:
+    background-color var(--motion-fast) var(--ease-enter),
+    border-color var(--motion-fast) var(--ease-enter),
+    color var(--motion-fast) var(--ease-enter),
+    opacity var(--motion-fast) var(--ease-enter),
+    transform 120ms var(--ease-enter);
+}
+
+.commitment__add,
+.commitment__delete,
+.switch {
+  transition:
+    background-color var(--motion-fast) var(--ease-enter),
+    color var(--motion-fast) var(--ease-enter),
+    opacity var(--motion-fast) var(--ease-enter),
+    transform 120ms var(--ease-enter);
+}
+
+.icon-button:active,
+.popup__footer button:active,
+.button:active,
+.commitment__check:active { transform: scale(.97); }
+.commitment__add:active,
+.commitment__delete:active,
+.switch:active { transform: scale(.97); }
+
+.rolling-time__digit { animation: digit-in var(--motion-fast) var(--ease-enter); }
+.dual-arc__value { transition: stroke-dasharray var(--motion-base) var(--ease-move); }
+.commitment__label { transition: color var(--motion-base) var(--ease-enter), opacity var(--motion-base) var(--ease-enter); }
+
+@keyframes digit-in {
+  from { opacity: .25; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes ember-pulse {
+  from { opacity: .32; transform: scale(.55); }
+  to { opacity: 0; transform: scale(1.65); }
+}
+
+html[data-keyboard-update="true"] *,
+html[data-theme-switching="true"] * { transition: none !important; animation: none !important; }
+
+@media (hover: hover) and (pointer: fine) {
+  .icon-button:hover,
+  .popup__footer button:hover { background: var(--surface-soft); color: var(--ink); }
+  .button--primary:hover { background: #2e89c1; }
+  .button--ghost:not(:disabled):hover { border-color: var(--focus-soft); color: var(--ink); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; scroll-behavior: auto !important; transition-duration: .01ms !important; }
+}

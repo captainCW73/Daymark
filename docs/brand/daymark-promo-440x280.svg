@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="280" viewBox="0 0 440 280" role="img" aria-labelledby="title desc">
+  <title id="title">Daymark promotional tile</title>
+  <desc id="desc">Daymark icon with the words See what remains.</desc>
+  <rect width="440" height="280" fill="#071016"/>
+  <g transform="translate(42 52) scale(.34)">
+    <rect width="512" height="512" rx="112" fill="#0b171f" stroke="#25343e" stroke-width="5"/>
+    <path d="M126 116v280" stroke="#25343e" stroke-width="28" stroke-linecap="round"/>
+    <path d="M126 254v142" stroke="#58c7fa" stroke-width="28" stroke-linecap="round"/>
+    <path d="M208 116v22m0 28v22m0 28v22m0 28v22m0 28v22" stroke="#c8e9f6" stroke-width="22" stroke-linecap="round"/>
+    <path d="M96 254h60" stroke="#f1a132" stroke-width="18" stroke-linecap="round"/>
+    <circle cx="358" cy="178" r="72" fill="none" stroke="#25343e" stroke-width="24"/>
+    <path d="M358 133v49l34 22" fill="none" stroke="#f2eee3" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="358" cy="178" r="11" fill="#58c7fa"/>
+    <path d="M294 340h128" stroke="#25343e" stroke-width="20" stroke-linecap="round"/>
+    <path d="M294 340h76" stroke="#58c7fa" stroke-width="20" stroke-linecap="round"/>
+  </g>
+  <text x="244" y="91" fill="#58c7fa" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="3">DAYMARK</text>
+  <text x="244" y="132" fill="#f2eee3" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="25" font-weight="600">See what</text>
+  <text x="244" y="163" fill="#f2eee3" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="25" font-weight="600">remains.</text>
+  <path d="M244 190h86" stroke="#25343e" stroke-width="6" stroke-linecap="round"/>
+  <path d="M244 190h54" stroke="#f1a132" stroke-width="6" stroke-linecap="round"/>
+</svg>

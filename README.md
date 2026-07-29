@@ -6,6 +6,12 @@
 
 Daymark is a local-first Chrome extension that keeps the time left in your day and work window visible on every website. It adds a thin ambient rail, a focused new-tab clock, daily to-dos, and a deliberate pause before distracting sites.
 
+| Use Daymark | Link | Status |
+| --- | --- | --- |
+| Website | [captaincw73.github.io/Daymark](https://captaincw73.github.io/Daymark/) | Public site and privacy policy |
+| Chrome | Chrome Web Store link added after approval | Submission package ready |
+| Source | [Build and load locally](#install-from-source) | Latest development version |
+
 ![Daymark new tab](docs/store/screenshot-newtab-1280x800.png)
 
 ## Features
@@ -72,7 +78,7 @@ npm install
 npm run dev
 ```
 
-The site includes the public privacy policy at `/privacy` and four optimized product demonstrations under `website/public/videos/`.
+The site includes the public privacy policy at `/privacy/` and four optimized, seamless product demonstrations under `website/public/videos/`. Pushes to `main` deploy through [GitHub Pages](.github/workflows/pages.yml).
 
 ## Project structure
 
